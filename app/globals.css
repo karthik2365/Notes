@@ -1,4 +1,15 @@
 @import "tailwindcss";
+/* /styles/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: To ensure H-screen works correctly */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 :root {
   --background: #ffffff;
